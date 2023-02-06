@@ -42,3 +42,5 @@ Welcome to the android-widgets wiki!
     - If the log icon is red: click on it and see why it failed
 
 <img width="613" alt="Screenshot 2023-02-06 at 12 00 34" src="https://user-images.githubusercontent.com/2159699/217049410-71a5cab6-8f05-49e8-92ad-ddaf1631082d.png">
+
+- Update the `README.md` with the latest version
